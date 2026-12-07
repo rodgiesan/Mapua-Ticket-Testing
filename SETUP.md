@@ -1,3 +1,5 @@
+> **Current version: demo mode (no database).** Since 2026-12-07, `index.html` saves everything in the visitor's browser (localStorage), like SnapShop, because the free Supabase project paused and the live site stopped working. Demo logins: `admin` / `admin123`, `agent` / `agent123`, `student` / `student123`. Emails are off: admins create accounts and reset passwords with a temporary password instead. The Supabase version below is commit `3f338dd`; to go back, restore that `index.html` and follow these steps.
+
 # Moving the MCL Help Desk to Supabase
 
 1. **Create the project.** supabase.com → New project. Wait for it to finish starting.
